@@ -58,6 +58,8 @@ QC_LOCATIONS = [
     ("st-marc", "St-Marc-des-Carrières"),
     ("st marc", "St-Marc-des-Carrières"),
     ("victoriaville", "Victoriaville"),
+    ("saint-georges", "Saint-Georges"),
+    ("st-georges", "Saint-Georges"),
 ]
 
 # Known EN US and CA locations — extend this list as needed
